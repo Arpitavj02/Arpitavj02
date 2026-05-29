@@ -1,4 +1,5 @@
-<img width="1693" height="929" alt="image" src="https://github.com/user-attachments/assets/9240c5b7-7abe-4109-87f2-697a39fca002" />
+<img width="1693" height="929" alt="image" src="https://github.com/user-attachments/assets/961fc25f-4ca4-4dd1-ae83-de172900cfb5" />
+
 
 
 # Hi 👋, I'm Arpita Vijayvargiya
