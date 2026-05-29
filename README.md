@@ -1,3 +1,7 @@
+<img width="1983" height="793" alt="image" src="https://github.com/user-attachments/assets/f03c0df4-ac42-49d3-abc7-476828bba5d8" />
+
+
+
 # Hi 👋, I'm Arpita Vijayvargiya
 ### 🚀 Full Stack Web Developer | Full Stack AI Engineer | Data Science Enthusiast
 🎓 B.Tech IT Student
