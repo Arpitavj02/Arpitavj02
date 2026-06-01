@@ -14,9 +14,8 @@
 * 💻 Full Stack Web Developer
 * 🤖 Full Stack AI Engineer
 * 📊 Data Science Enthusiast
-* ☕ Java Developer
 * 🌐 Building modern web applications using React, Node.js, and MongoDB
-* 🔍 Interested in Artificial Intelligence, Machine Learning, and Data Analytics
+* 🔍 Interested in Artificial Intelligence, Machine Learning, and Data science
 * 🚀 Continuously learning and contributing to Open Source
 
 ---
