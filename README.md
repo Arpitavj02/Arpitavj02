@@ -130,6 +130,6 @@
 
 * LinkedIn: inkedin.com/in/arpitavijayergiya/
 * GitHub: https://github.com/Arpitavj02
-* Email: arpitavj04@gmail.com
+
 
 
